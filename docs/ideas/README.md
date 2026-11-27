@@ -14,6 +14,4 @@ rest.
 Each idea gets one line below, a link and a few words.
 
 - [Existing code](existing-code.md): reaching held decisions in a project that already has code.
-- [Decision content](decision-content.md): decisions state the present, never the history.
-- [Plan files](plan-files.md): a gitignored folder for an entry's implementation plan.
 - [Document review](document-review.md): a model per document type checks the rules a pattern cannot.

@@ -28,7 +28,8 @@ Copy every file under `${CLAUDE_PLUGIN_ROOT}/skills/setting-up/templates/` to
 the same path in the project, filling the tokens. Skip `.github/` unless the
 owner said the project is on GitHub. Two files may already exist and are
 merged, never replaced. If `CLAUDE.md` exists, add `@AGENTS.md` as its first
-line. If `.claude/settings.json` exists, merge the two keys into it.
+line. If `.claude/settings.json` exists, merge the two keys into it. Add
+`plans/` to `.gitignore`, creating the file if there is none.
 
 Then run `groundwork-docs-check` and fix what it reports. Leave the Goals,
 Non-goals and Language sections for the owner to fill, and offer to grill

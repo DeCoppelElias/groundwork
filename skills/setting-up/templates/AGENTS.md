@@ -40,11 +40,13 @@ of every choice and the changes it makes, and applies them on a branch after
 ## Roadmap entries
 
 An entry is built on its own branch, `entry-<slug>`. A review covers what the
-branch changed, and a finding it did not cause goes into `docs/ideas/`. Grill the details it
-leaves open before planning. It is finished when the tests pass, the code is
-reviewed, its status reads `done`, the project's README covers any change to what a
-user can do or how they run it, any idea it built is deleted with its
-index line, any choice made on the way is in its decision, and
+branch changed, and a finding it did not cause goes into `docs/ideas/`. Grill
+the details it leaves open before planning. Its implementation plan goes in
+`plans/`, whatever a planning skill's default is, and is never committed. It
+is finished when the tests pass, the code is reviewed, its status reads
+`done`, the project's README covers any change to what a user can do or how
+they run it, its plan is deleted, any idea it built is deleted with its index
+line, any choice made on the way is in its decision, and
 `groundwork-docs-check` is clean. Then it merges on {{OWNER}}'s go.
 
 ## Build and run

@@ -29,5 +29,11 @@ separate bugs list was rejected as one more document for the same shape.
 An idea is deleted once built, because its decision and the code then hold
 it, and a kept file would only repeat them.
 
+A decision states the choice as it stands now and why, never how the project
+used to be, since a reader wants the current choice and Git keeps the rest.
+An entry's implementation plan lives in a gitignored `plans/` folder and is
+deleted when the entry merges, so it is working material and never a
+document that drifts.
+
 The checker enforces the parts a pattern can see: links, indexes, status
 lines, file names, the design's length, and no code in the design or glossary.
