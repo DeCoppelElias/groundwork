@@ -6,6 +6,13 @@ never holds. DESIGN.md holds vision, goals and non-goals only, under 150
 lines, and links no decision, because a design that restated decisions grew
 into a second, drifting copy of them.
 
+A document holds what its reader cannot get from the code. It repeats the
+code only for a reader who will not read it, such as a visitor to the
+README, and only what a user sees: what the project does and how to run it.
+How it is built stays in the code, because a repeat that no reader needs goes
+stale with nobody noticing. The glossary uses grill-with-docs' format, with
+the lane at its top.
+
 Decisions are one file per topic, named by the topic and rewritten in place
 when the choice changes, in mattpocock's short format with its three-part bar:
 hard to reverse, surprising, a real trade-off. Numbered records were rejected
@@ -15,6 +22,10 @@ current choice. Git keeps the history.
 Roadmap entries are files named by slug, with the order only in the roadmap's
 README, so inserting an entry renumbers nothing. Nothing names an entry by
 number.
+
+Ideas also hold bugs found outside the work at hand, such as review
+findings a branch did not cause, so a bug needs no lane of its own. A
+separate bugs list was rejected as one more document for the same shape.
 
 The checker enforces the parts a pattern can see: links, indexes, status
 lines, file names, the design's length, and no code in the design or glossary.

@@ -1,6 +1,6 @@
 # Found bugs
 
-Status: idea.
+Status: built, settled by [Documents](../adr/documents.md).
 
 ## What it does
 

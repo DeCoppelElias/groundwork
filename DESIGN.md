@@ -22,6 +22,9 @@ build order lives, and asks the owner when something fits none of them.
   every project through the plugin, not through copies to update by hand.
 - Nothing drifts unseen. What a pattern can catch, the checker catches in the
   editor and in CI. What it cannot, the documents' own rules let an agent see.
+- Nothing the code already says. A document holds what its reader cannot
+  get from the code. It repeats the code only for a reader who will not read
+  it, and only what a user sees, so how the project is built has one copy.
 - Only what earns its place. A workflow becomes a skill only when an agent
   without one gets it wrong.
 

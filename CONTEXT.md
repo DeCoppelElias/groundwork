@@ -28,7 +28,7 @@ The subject a decision covers, which is also its file name.
 _Avoid_: area (an area groups topics in the decisions index)
 
 **Idea**:
-Something wanted and not decided, with a status of idea, planned or built.
+Something wanted and not decided, a feature or a bug to fix, with a status of idea, planned or built.
 _Avoid_: proposal, backlog item
 
 **Entry**:
