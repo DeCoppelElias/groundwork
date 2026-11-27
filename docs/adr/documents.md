@@ -26,6 +26,8 @@ number.
 Ideas also hold bugs found outside the work at hand, such as review
 findings a branch did not cause, so a bug needs no lane of its own. A
 separate bugs list was rejected as one more document for the same shape.
+An idea is deleted once built, because its decision and the code then hold
+it, and a kept file would only repeat them.
 
 The checker enforces the parts a pattern can see: links, indexes, status
 lines, file names, the design's length, and no code in the design or glossary.

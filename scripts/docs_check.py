@@ -138,7 +138,7 @@ def check_adrs(root, findings):
             findings.append(f"{rel}:1: no title heading")
 
 
-IDEA_STATUSES = {"idea", "planned", "built"}
+IDEA_STATUSES = {"idea", "planned"}
 IDEA_SECTIONS = ["What it does", "Why it is interesting", "What it would touch", "Open questions"]
 STATUS_LINE = re.compile(r"^Status: (.+?)\.?$", re.MULTILINE)
 
@@ -151,10 +151,10 @@ def check_ideas(root, findings):
         check_slug_and_index(path, rel, index, "ideas", findings)
         status = STATUS_LINE.search(text)
         word = status.group(1).split()[0].rstrip(".,") if status else None
-        if word not in IDEA_STATUSES:
+        if word == "built":
+            findings.append(f"{rel}: built, so delete it and its index line")
+        elif word not in IDEA_STATUSES:
             findings.append(f"{rel}: status must start with one of {sorted(IDEA_STATUSES)}")
-        elif word == "built" and "../adr/" not in status.group(1):
-            findings.append(f"{rel}: built but links no decision in its status line")
         elif word == "planned" and "../roadmap/" not in status.group(1):
             findings.append(f"{rel}: planned but links no roadmap entry in its status line")
         for section in IDEA_SECTIONS:

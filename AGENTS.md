@@ -43,7 +43,8 @@ An entry is built on its own branch, `entry-<slug>`. A review covers what the
 branch changed, and a finding it did not cause goes into `docs/ideas/`. Grill the details it
 leaves open before planning. It is finished when the tests pass, the code is
 reviewed, its status reads `done`, the project's README covers any change to what a
-user can do or how they run it, any idea it built is marked `built`, any choice made on the way is in its decision, and
+user can do or how they run it, any idea it built is deleted with its
+index line, any choice made on the way is in its decision, and
 `python scripts/docs_check.py .` is clean. Then it merges on the maintainer's go.
 
 ## Build and run

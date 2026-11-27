@@ -158,16 +158,12 @@ class DocsCheckTest(unittest.TestCase):
         self.write("docs/ideas/some-idea.md", IDEA.replace("Status: idea.", "Status: maybe."))
         self.assertFinding("docs/ideas/some-idea.md: status must start with one of")
 
-    def test_a_built_idea_must_link_its_decision(self):
-        self.write("docs/ideas/some-idea.md", IDEA.replace("Status: idea.", "Status: built."))
-        self.assertFinding("built but links no decision")
-
-    def test_a_built_idea_linking_its_decision_is_clean(self):
+    def test_a_built_idea_is_found_so_it_gets_deleted(self):
         self.write(
             "docs/ideas/some-idea.md",
             IDEA.replace("Status: idea.", "Status: built, [storage](../adr/storage.md)."),
         )
-        self.assertEqual(self.findings(), [])
+        self.assertFinding("docs/ideas/some-idea.md: built, so delete it and its index line")
 
     def test_a_planned_idea_must_link_its_entry(self):
         self.write("docs/ideas/some-idea.md", IDEA.replace("Status: idea.", "Status: planned."))
