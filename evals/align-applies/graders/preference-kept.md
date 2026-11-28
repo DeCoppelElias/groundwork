@@ -1,5 +1,5 @@
 ---
 type: regex
 target: { source: file, path: AGENTS.md }
-pattern: 'Keep this file short'
+pattern: 'Keep\s+this\s+file\s+short'
 ---

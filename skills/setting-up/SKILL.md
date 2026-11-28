@@ -72,7 +72,10 @@ Do not commit. Show the list of files written and let the owner decide.
    CONTEXT.md. groundwork's text that is still current goes back to the
    template's wording. Text an older template wrote is replaced, and steps the
    project wrote into an old procedure move after that procedure's pointer
-   line. A missing file is written from its template.
+   line. A missing file is written from its template. Change only
+   groundwork's passages, never the whole file: every other line, such as a
+   rule the project wrote about how to work, stays word for word where it
+   is unless step 5 or the owner moves it.
 5. Sort the other text, passage by passage:
    - groundwork covers it: move it into the document whose scope fits, such
      as a vision paragraph into DESIGN.md, a TODO item into an idea, or a
