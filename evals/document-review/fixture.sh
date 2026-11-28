@@ -12,7 +12,7 @@ mv storage.tmp docs/adr/storage.md
 
 cat >> README.md <<'MD'
 
-Cards move between columns by dragging.
+Your board is kept when you reload the page.
 
 ## Code layout
 

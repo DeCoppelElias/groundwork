@@ -15,9 +15,9 @@ CI, where no one can answer a judgement call.
 
 ## Reviewers
 
-One Haiku subagent per type: design, glossary, decisions, ideas, roadmap,
-AGENTS.md and README. A type splits into batches only past 50,000 tokens.
-Folder READMEs are not reviewed, since they hold the document scopes.
+The main agent reviews each type in turn: design, glossary, decisions, ideas,
+roadmap, AGENTS.md and README. Folder READMEs are not reviewed, since they
+hold the document scopes.
 
 Each reviewer reads its documents, their document scope, the Documents section
 of AGENTS.md, the glossary and the other types' indexes. The README reviewer

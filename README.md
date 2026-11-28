@@ -26,7 +26,7 @@ and stay within their rules. The rules live in `AGENTS.md`, and the
 procedures are skills: `setting-up` writes the documents, and
 `finishing-a-roadmap-entry` closes out a roadmap entry before it merges, and
 `reviewing-the-documents` checks the documents for what the docs check cannot
-see, with one Haiku reviewer per document type. To
+see. To
 add steps of your own when a roadmap entry finishes, write them after the
 finishing line in `AGENTS.md`.
 

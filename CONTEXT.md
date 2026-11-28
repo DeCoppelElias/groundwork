@@ -3,11 +3,12 @@
 A Claude Code plugin that gives a project a small set of documents and the
 workflows around them, so an AI agent can work in it in a structured way.
 
-This file is the glossary and nothing else: each word the project uses for its
-own concepts, defined in a sentence or two, with the words to avoid. A word to
-avoid is one that would mean the same thing and nothing else here; a word with
-another meaning in use gets its own entry instead. No implementation, no
-decisions, no code. A general programming term does not belong here.
+After a line on what the project is, this file is the glossary and nothing
+else: each word the project uses for its own concepts, defined in a sentence
+or two, with the words to avoid where there are any. A word to avoid is one
+that would mean the same thing and nothing else here; a word with another
+meaning in use gets its own entry instead. No implementation, no decisions, no
+code. A general programming term does not belong here.
 
 ## Language
 
@@ -53,8 +54,8 @@ entry, shipped as a skill.
 The rules in AGENTS.md and the procedures together.
 
 **Document review**:
-A check of the documents against their document scopes, one reviewer per
-document type.
+A check of the documents against their document scopes, one document type at a
+time.
 
 **Grill**:
 A session of questions that settles a design before it is written down.

@@ -16,7 +16,8 @@ which have documents of their own.
   A new idea goes here without asking, in the format its README gives.
 - `docs/roadmap/` the committed build order, listed in its README.
 - `README.md` for people who will not read the code: what the project is,
-  how to install and run it, and what it can do. Never how it is built.
+  how to install and run it, and what it can do once built. Never how it is
+  built.
 
 Each document says at its top what it holds and never holds. When you are not
 sure where something belongs, ask the owner rather than picking. Link a

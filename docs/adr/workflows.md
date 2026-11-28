@@ -20,6 +20,10 @@ AGENTS.md is the owner's and the skill is the kit's. The finishing skill runs
 before any general finishing skill and ends at asking the owner, so another
 plugin's skill may do the merge after the go.
 
+The document review runs in the main agent, one document type at a time.
+A Haiku reviewer per type was rejected: in its eval the main agent alone
+found the same breaks at half the cost.
+
 A grill writes nothing until it ends, then sends a summary and applies the
 changes after the owner says go. Grilling itself uses mattpocock's
 `grill-with-docs` rather than a groundwork skill.

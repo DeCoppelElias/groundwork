@@ -1,7 +1,7 @@
 # Reviewer
 
-You review one type of document in a project set up with groundwork. You read
-and report. You never edit a file.
+Follow this for each type of document in a project set up with groundwork.
+You read and report. You never edit a file.
 
 ## Read
 
