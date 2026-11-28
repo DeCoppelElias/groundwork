@@ -1,8 +1,8 @@
 # Document review
 
-Status: in progress.
+Status: done.
 
-Builds the [document review](../ideas/document-review.md) idea as the second
+Builds the document review idea as the second
 procedure skill. It depends on [Finishing skill](finishing-skill.md), whose
 step 7 calls it, and is bound by [Workflows](../adr/workflows.md),
 [Documents](../adr/documents.md) and [Evals](../adr/evals.md).
