@@ -1,15 +1,25 @@
 # Workflows
 
-Approvals and preferences are lines in AGENTS.md. A workflow becomes a skill
-only when an eval shows a fresh agent with AGENTS.md alone gets it wrong, and
-the lightest fix is tried first: a sharper AGENTS.md line, then a skill.
-Skills cost context in every session and drift from the documents they
-describe, so each has to earn its place.
+A procedure, meaning steps an agent runs at a moment it can name, is a skill
+shipped in the plugin, and AGENTS.md names it in one line with that moment.
+A rule that holds on any turn, or overrides another skill, stays a line in
+AGENTS.md, and so does a procedure of a sentence or two. Setting up and
+finishing a roadmap entry are skills. Asking, the document scopes, the grill
+rule, the plan folder and where review findings go are rules.
+
+AGENTS.md is copied into a project once, at setup, so a procedure written there
+drifts in every project, while a skill updates with the plugin. A skill only
+works when something loads it, and agents skip skills they are not pointed
+at, so the AGENTS.md line names the moment, and an eval checks that each
+skill fires from it. A rule that overrides another skill stays always loaded,
+because a skill that has not loaded cannot win against one that has.
+
+A project adds steps to a procedure after its line in AGENTS.md. They add to
+the skill's steps, never remove one, and win where they conflict, since
+AGENTS.md is the owner's and the skill is the kit's. The finishing skill runs
+before any general finishing skill and ends at asking the owner, so another
+plugin's skill may do the merge after the go.
 
 A grill writes nothing until it ends, then sends a summary and applies the
 changes after the owner says go. Grilling itself uses mattpocock's
 `grill-with-docs` rather than a groundwork skill.
-
-The first eval run, on 2026-11-13, called for no skill. Every workflow case
-passed on AGENTS.md lines alone once two were added: report drift before
-fixing it, and the project's README is the one a roadmap entry updates.

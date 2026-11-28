@@ -25,8 +25,9 @@ build order lives, and asks the owner when something fits none of them.
 - Nothing the code already says. A document holds what its reader cannot
   get from the code. It repeats the code only for a reader who will not read
   it, and only what a user sees, so how the project is built has one copy.
-- Only what earns its place. A workflow becomes a skill only when an agent
-  without one gets it wrong.
+- Only what earns its place. Each document, rule and skill is there because
+  an agent without it gets something wrong. Rules an agent needs on every turn
+  are always in front of it, and procedures load when their moment comes.
 
 ## Non-goals
 

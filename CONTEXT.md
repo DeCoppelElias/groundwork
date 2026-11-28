@@ -12,8 +12,8 @@ decisions, no code. A general programming term does not belong here.
 ## Language
 
 **Document**:
-One of the files groundwork sets up: the design, the glossary, a decision, an
-idea, a roadmap entry, or AGENTS.md.
+One of the files groundwork sets up or keeps in step: the design, the
+glossary, a decision, an idea, a roadmap entry, AGENTS.md, or the README.
 _Avoid_: doc page
 
 **Document scope**:
@@ -44,6 +44,13 @@ _Avoid_: milestone, phase
 **Owner**:
 The person who approves, named in AGENTS.md.
 _Avoid_: maintainer
+
+**Procedure**:
+Steps an agent runs at a moment it can name, such as finishing a roadmap
+entry, shipped as a skill.
+
+**Workflow**:
+The rules in AGENTS.md and the procedures together.
 
 **Grill**:
 A session of questions that settles a design before it is written down.

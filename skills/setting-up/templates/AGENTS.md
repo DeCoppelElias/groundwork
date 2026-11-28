@@ -11,6 +11,8 @@
 - `docs/ideas/` what is wanted and not decided, and bugs found along the way.
   A new idea goes here without asking, in the format its README gives.
 - `docs/roadmap/` the committed build order, listed in its README.
+- `README.md` for people who will not read the code: what the project is,
+  how to install and run it, and what it can do. Never how it is built.
 
 Each document says at its top what it holds and never holds. When you are not
 sure where something belongs, ask {{OWNER}} rather than picking. Link a
@@ -44,11 +46,11 @@ A roadmap entry is built on its own branch, `entry-<slug>`. A review covers
 what the branch changed, and a finding it did not cause goes into
 `docs/ideas/`. Grill the details it leaves open before planning. Its
 implementation plan goes in `plans/`, whatever a planning skill's default is,
-and is never committed. It is finished when the tests pass, the code is
-reviewed, its status reads `done`, the project's README covers any change to
-what a user can do or how they run it, its plan is deleted, any idea it built
-is deleted with its index line, any choice made on the way is in its decision,
-and `groundwork-docs-check` is clean. Then it merges on {{OWNER}}'s go.
+and is never committed.
+
+When a roadmap entry's code is written, or {{OWNER}} asks to wrap it up,
+finish it with `groundwork:finishing-a-roadmap-entry` before any general
+finishing skill. Steps this project adds go after this line.
 
 ## Build and run
 

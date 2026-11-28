@@ -1,6 +1,6 @@
 # Finishing skill
 
-Status: not started.
+Status: in progress.
 
 Builds the [skills for procedures](../ideas/skills-for-procedures.md) idea:
 the first procedure moves out of AGENTS.md into a skill. It depends on no
