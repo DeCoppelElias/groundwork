@@ -15,5 +15,4 @@ Each idea gets one line below, a link and a few words.
 
 - [Existing code](existing-code.md): reaching held decisions in a project that already has code.
 - [Document review](document-review.md): a model per document type checks the rules a pattern cannot.
-- [Skills for procedures](skills-for-procedures.md): AGENTS.md keeps the rules, skills hold the procedures it names.
 - [Owner overrides](owner-overrides.md): where an owner's changes to the kit live, and how they differ from drift.

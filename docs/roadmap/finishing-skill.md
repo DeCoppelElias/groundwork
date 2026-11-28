@@ -1,12 +1,12 @@
 # Finishing skill
 
-Status: in progress.
+Status: done.
 
-Builds the [skills for procedures](../ideas/skills-for-procedures.md) idea:
-the first procedure moves out of AGENTS.md into a skill. It depends on no
-other roadmap entry and is bound by [Workflows](../adr/workflows.md),
-[Documents](../adr/documents.md) and [Evals](../adr/evals.md). The
-workflows decision is rewritten in place to state the new bar.
+Builds the skills for procedures idea: the first procedure moves out of
+AGENTS.md into a skill. It depends on no other roadmap entry and is bound by
+[Workflows](../adr/workflows.md), [Documents](../adr/documents.md) and
+[Evals](../adr/evals.md). The workflows decision is rewritten in place to
+state the new bar.
 
 ## The bar
 
