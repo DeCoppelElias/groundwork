@@ -1,6 +1,6 @@
 # Owner overrides
 
-Status: idea.
+Status: planned, in [Document alignment](../roadmap/document-alignment.md).
 
 ## What it does
 

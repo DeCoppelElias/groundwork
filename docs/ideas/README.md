@@ -15,3 +15,4 @@ Each idea gets one line below, a link and a few words.
 
 - [Existing code](existing-code.md): reaching held decisions in a project that already has code.
 - [Owner overrides](owner-overrides.md): where an owner's changes to the kit live, and how they differ from drift.
+- [Upgrading](upgrading.md): checking a project against the current kit and bringing it in line.
