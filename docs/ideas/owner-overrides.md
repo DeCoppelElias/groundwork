@@ -4,10 +4,11 @@ Status: idea.
 
 ## What it does
 
-Lets an owner change any rule, lane or template the kit ships, in a place a
-plugin update leaves alone, and tells an agent how to tell such a change from
-drift. Today the one case covered is extra finishing steps written beside a
-pointer line in AGENTS.md, which add to the skill and win on conflict.
+Lets an owner change any rule, document scope or template the kit ships, in a
+place a plugin update leaves alone, and tells an agent how to tell such a
+change from drift. Today the one case covered is extra finishing steps written
+beside a pointer line in AGENTS.md, which add to the skill and win on
+conflict.
 
 ## Why it is interesting
 
@@ -31,7 +32,7 @@ setting-up skill, and the documents decision.
 ## Open questions
 
 - Is it one section in AGENTS.md, a file of its own, or a note in the
-  document whose lane changes?
+  document whose scope changes?
 - May an owner remove a kit rule, such as the review step, or only add and
   narrow?
 - When a project's glossary avoids a word the kit's text uses, does the kit

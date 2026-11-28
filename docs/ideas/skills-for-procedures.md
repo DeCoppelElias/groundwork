@@ -5,9 +5,9 @@ Status: planned, built by [Finishing skill](../roadmap/finishing-skill.md).
 ## What it does
 
 Changes when a workflow becomes a skill. AGENTS.md keeps only the rules in
-force on every turn, such as when to ask and the documents' lanes, plus one
+force on every turn, such as when to ask and the document scopes, plus one
 line per procedure naming the skill that runs it. Procedures an agent runs
-now and then, such as finishing an entry or reviewing the documents, move
+now and then, such as finishing a roadmap entry or reviewing the documents, move
 into skills shipped with the plugin. Documents stay context: what the
 project is, its words, its decisions and its order.
 
@@ -33,7 +33,7 @@ and https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-wi
 ## What it would touch
 
 The workflows decision, the AGENTS.md template and its copies, new skills
-such as one for finishing an entry, and evals that check each skill fires
+such as one for finishing a roadmap entry, and evals that check each skill fires
 from its pointer line.
 
 ## Open questions

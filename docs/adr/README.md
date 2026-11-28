@@ -23,7 +23,7 @@ it to find which decisions bear on a piece of work.
 
 ## Documents
 
-- [Documents](documents.md) the six documents, their lanes, topic decisions and slug entries.
+- [Documents](documents.md) the six documents, their scopes, topic decisions and roadmap entries named by slug.
 
 ## Workflows
 

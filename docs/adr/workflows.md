@@ -12,4 +12,4 @@ changes after the owner says go. Grilling itself uses mattpocock's
 
 The first eval run, on 2026-11-13, called for no skill. Every workflow case
 passed on AGENTS.md lines alone once two were added: report drift before
-fixing it, and the project's README is the one an entry updates.
+fixing it, and the project's README is the one a roadmap entry updates.

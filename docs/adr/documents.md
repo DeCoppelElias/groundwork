@@ -11,7 +11,7 @@ code only for a reader who will not read it, such as a visitor to the
 README, and only what a user sees: what the project does and how to run it.
 How it is built stays in the code, because a repeat that no reader needs goes
 stale with nobody noticing. The glossary uses grill-with-docs' format, with
-the lane at its top.
+its document scope at its top.
 
 Decisions are one file per topic, named by the topic and rewritten in place
 when the choice changes, in mattpocock's short format with its three-part bar:
@@ -24,15 +24,15 @@ README, so inserting an entry renumbers nothing. Nothing names an entry by
 number.
 
 Ideas also hold bugs found outside the work at hand, such as review
-findings a branch did not cause, so a bug needs no lane of its own. A
+findings a branch did not cause, so a bug needs no document of its own. A
 separate bugs list was rejected as one more document for the same shape.
 An idea is deleted once built, because its decision and the code then hold
 it, and a kept file would only repeat them.
 
 A decision states the choice as it stands now and why, never how the project
-used to be, since a reader wants the current choice and Git keeps the rest.
-An entry's implementation plan lives in a gitignored `plans/` folder and is
-deleted when the entry merges, so it is working material and never a
+used to be, since a reader wants the current choice and Git keeps the rest. A
+roadmap entry's implementation plan lives in a gitignored `plans/` folder and
+is deleted when the entry merges, so it is working material and never a
 document that drifts.
 
 The checker enforces the parts a pattern can see: links, indexes, status

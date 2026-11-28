@@ -4,10 +4,10 @@ A Claude Code plugin that gives a project a small set of documents and the
 workflows around them, so an AI agent can work in it in a structured way.
 
 This file is the glossary and nothing else: each word the project uses for its
-own concepts, defined in a sentence or two, with the words to avoid. A word to avoid is
-one that would mean the same thing and nothing else here; a word with another
-meaning in use gets its own entry instead. No implementation, no decisions,
-no code. A general programming term does not belong here.
+own concepts, defined in a sentence or two, with the words to avoid. A word to
+avoid is one that would mean the same thing and nothing else here; a word with
+another meaning in use gets its own entry instead. No implementation, no
+decisions, no code. A general programming term does not belong here.
 
 ## Language
 
@@ -16,9 +16,12 @@ One of the files groundwork sets up: the design, the glossary, a decision, an
 idea, a roadmap entry, or AGENTS.md.
 _Avoid_: doc page
 
-**Lane**:
-What a document holds and never holds, stated at its top.
-_Avoid_: scope, section rules
+**Document scope**:
+What a document covers and never covers, stated at its top.
+_Avoid_: lane, section rules
+
+**Drift**:
+A document that is out of date, or holds something outside its document scope.
 
 **Decision**:
 A file in `docs/adr/` that states the current choice on one topic and why.
@@ -34,7 +37,7 @@ A group of topics under one heading in the decisions index.
 Something wanted and not decided, a feature or a bug to fix, with a status of idea or planned, and deleted once built.
 _Avoid_: proposal, backlog item
 
-**Entry**:
+**Roadmap entry**:
 One step of the roadmap, a file named by its slug, with a status.
 _Avoid_: milestone, phase
 
