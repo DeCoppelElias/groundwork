@@ -4,9 +4,10 @@ A Claude Code plugin that gives a project a small set of documents and the
 workflows around them, so an AI agent can work in it in a structured way.
 
 This file is the glossary and nothing else: each word the project uses for its
-own concepts, defined in a sentence or two, with the words to avoid. No
-implementation, no decisions, no code. A general programming term does not
-belong here.
+own concepts, defined in a sentence or two, with the words to avoid. A word to avoid is
+one that would mean the same thing and nothing else here; a word with another
+meaning in use gets its own entry instead. No implementation, no decisions,
+no code. A general programming term does not belong here.
 
 ## Language
 
@@ -25,7 +26,9 @@ _Avoid_: ADR number, record
 
 **Topic**:
 The subject a decision covers, which is also its file name.
-_Avoid_: area (an area groups topics in the decisions index)
+
+**Area**:
+A group of topics under one heading in the decisions index.
 
 **Idea**:
 Something wanted and not decided, a feature or a bug to fix, with a status of idea or planned, and deleted once built.
@@ -37,8 +40,8 @@ _Avoid_: milestone, phase
 
 **Owner**:
 The person who approves, named in AGENTS.md.
-_Avoid_: user, maintainer
+_Avoid_: maintainer
 
 **Grill**:
 A session of questions that settles a design before it is written down.
-_Avoid_: interview, review
+_Avoid_: interview

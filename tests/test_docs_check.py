@@ -209,6 +209,27 @@ class DocsCheckTest(unittest.TestCase):
         self.write("AGENTS.md", "# AGENTS.md\n\nThe skill fills `{{OWNER}}`.\n")
         self.assertEqual(self.findings(), [])
 
+    def test_an_avoided_word_is_found(self):
+        self.write("docs/adr/storage.md", ADR + "\nEach ticket is one line.\n")
+        self.assertFinding("docs/adr/storage.md:5: says 'ticket'; the glossary's word is Card")
+
+    def test_an_avoided_word_is_found_whatever_its_case(self):
+        self.write("AGENTS.md", "# AGENTS.md\n\nTicket order is kept.\n")
+        self.assertFinding("AGENTS.md:3: says 'ticket'")
+
+    def test_an_avoided_phrase_is_found(self):
+        self.write("CONTEXT.md", CONTEXT.replace("_Avoid_: ticket", "_Avoid_: ticket, task card"))
+        self.write("README.md", "# Sample\n\nAdd a task card.\n")
+        self.assertFinding("README.md:3: says 'task card'")
+
+    def test_an_avoided_word_inside_code_is_ignored(self):
+        self.write("docs/adr/storage.md", ADR + "\nThe `ticket` field is legacy.\n")
+        self.assertEqual(self.findings(), [])
+
+    def test_an_avoided_word_inside_a_longer_word_is_ignored(self):
+        self.write("docs/adr/storage.md", ADR + "\nTicketing is out of scope.\n")
+        self.assertEqual(self.findings(), [])
+
     def test_a_missing_root_is_reported_as_such(self):
         missing = str(self.root / "nowhere")
         with redirect_stdout(io.StringIO()) as out:

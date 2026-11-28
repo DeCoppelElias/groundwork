@@ -36,4 +36,6 @@ deleted when the entry merges, so it is working material and never a
 document that drifts.
 
 The checker enforces the parts a pattern can see: links, indexes, status
-lines, file names, the design's length, and no code in the design or glossary.
+lines, file names, the design's length, no code in the design or glossary,
+and no word the glossary says to avoid. A glossary's avoid list holds only
+true synonyms, so the check can flag every use without exceptions.
