@@ -77,12 +77,12 @@ CONTEXT.md instead. Alignment proposes removing a project's avoid lines.
 
 The skill asks twice. First it shows the preferences and overrides and the
 file list. Then it sends every proposed change at once, grouped as
-groundwork's text, content moves, removals and questions, and the check and review findings. After the
-go it applies the changes on a branch, `align-documents`, without committing.
-Once the owner has seen the diff and confirms, it commits, merges and pushes,
-or skips the push when there is no remote. Tokens are read from the existing
-AGENTS.md, and only a missing one is asked. A setup with no documents is
-unchanged.
+groundwork's text, content moves, removals and questions, and the check and
+review findings. After the go it applies the changes on a branch,
+`align-documents`, without committing. Once the owner has seen the diff and
+confirms, it commits, merges and pushes, or skips the push when there is no
+remote. Tokens are read from the existing AGENTS.md, and only a missing one is
+asked. A setup with no documents is unchanged.
 
 ## Eval
 
