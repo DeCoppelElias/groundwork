@@ -23,7 +23,8 @@ turns up before moving on. AGENTS.md names the owner and the commands.
    README included if users see a change, and fix what it finds in text this
    branch wrote. Report what it finds in older text. The docs check is clean.
 8. Do the steps AGENTS.md adds after its finishing line, if any. They add to
-   this list and never remove from it, and where they conflict with it,
-   AGENTS.md wins.
+   this list, and where they conflict with it, AGENTS.md wins. A step that
+   AGENTS.md's Owner overrides section removes or changes is skipped or
+   changed, and the summary says so.
 9. Ask the owner to merge, with a summary of what each step did. Never merge
    or push before the owner says go. After the go, any skill may do the merge.

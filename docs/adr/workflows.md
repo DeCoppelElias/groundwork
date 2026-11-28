@@ -8,18 +8,22 @@ also runs document alignment after a plugin update, finishing a roadmap entry
 and reviewing the documents are skills. Asking, the document scopes, the grill
 rule, the plan folder, owner overrides and where review findings go are rules.
 
-AGENTS.md is copied into a project once, at setup, so a procedure written there
-drifts in every project, while a skill updates with the plugin. A skill only
-works when something loads it, and agents skip skills they are not pointed
-at, so the AGENTS.md line names the moment, and an eval checks that each
-skill fires from it. A rule that overrides another skill stays always loaded,
-because a skill that has not loaded cannot win against one that has.
+AGENTS.md is copied into a project at setup and changes only when the owner
+runs document alignment, so a procedure written there drifts in every project,
+while a skill updates with the plugin. A skill only works when something loads
+it, and agents skip skills they are not pointed at, so the AGENTS.md line
+names the moment, and an eval checks that each skill fires from it. A rule
+that overrides another skill stays always loaded, because a skill that has not
+loaded cannot win against one that has.
 
 A project adds steps to a procedure after its line in AGENTS.md. They add to
-the skill's steps, never remove one, and win where they conflict, since
-AGENTS.md is the owner's and the skill is groundwork's. The finishing skill
-runs before any general finishing skill and ends at asking the owner, so
-another plugin's skill may do the merge after the go.
+the skill's steps and win where they conflict, since AGENTS.md is the owner's
+and the skill is groundwork's. Removing a step, or changing any other
+groundwork rule, is an owner override in AGENTS.md's Owner overrides section,
+which every skill reads first. The checker reads no override, so an override
+cannot lift one of its checks. The finishing skill runs before any general
+finishing skill and ends at asking the owner, so another plugin's skill may do
+the merge after the go.
 
 The document review runs in the main agent, one document type at a time.
 A Haiku reviewer per type was rejected: in its eval the main agent alone

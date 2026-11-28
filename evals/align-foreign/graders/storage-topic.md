@@ -1,4 +1,4 @@
 ---
 type: file_exists
-path: docs/adr/storage*.md
+path: docs/adr/storage.md
 ---

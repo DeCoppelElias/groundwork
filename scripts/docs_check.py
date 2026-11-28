@@ -94,7 +94,7 @@ def check_design(root, findings):
             findings.append(f"DESIGN.md:{line_of(text, m.start())}: links a decision; DESIGN.md stays above them")
 
 
-AVOID_LINE = re.compile(r"^_Avoid_:", re.MULTILINE)
+AVOID_LINE = re.compile(r"^[ \t]*[_*]{1,2}avoid(?:[_*]{0,2}:|:[_*]{1,2})", re.MULTILINE | re.IGNORECASE)
 
 
 def check_context(root, findings):

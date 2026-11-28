@@ -212,9 +212,11 @@ class DocsCheckTest(unittest.TestCase):
         self.write("CONTEXT.md", CONTEXT + "_Avoid_: ticket\n")
         self.assertFinding("CONTEXT.md:9: an avoid list")
 
-    def test_an_avoid_line_inside_code_is_ignored(self):
-        self.write("CONTEXT.md", CONTEXT + "\nThe format once had `_Avoid_: word` lines.\n")
-        self.assertEqual(self.findings(), [])
+    def test_an_avoid_line_in_another_emphasis_is_found(self):
+        for line in ["*Avoid*: ticket", "  _Avoid_: ticket", "**Avoid:** ticket", "_avoid_: ticket"]:
+            with self.subTest(line=line):
+                self.write("CONTEXT.md", CONTEXT + line + "\n")
+                self.assertFinding("CONTEXT.md:9: an avoid list")
 
     def test_a_synonym_is_no_longer_a_finding(self):
         self.write("docs/adr/storage.md", ADR + "\nEach ticket is one line.\n")

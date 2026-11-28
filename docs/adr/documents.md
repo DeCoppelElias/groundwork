@@ -13,11 +13,11 @@ How it is built stays in the code, because a repeat that no reader needs goes
 stale with nobody noticing. The glossary uses grill-with-docs' format without
 its avoid lists, with its document scope at its top.
 
-Decisions are one file per topic, named by the topic and rewritten in place
-when the choice changes, in mattpocock's short format with its three-part bar:
-hard to reverse, surprising, a real trade-off. Numbered records were rejected
-because a reader had to replay a chain of superseded files to learn the
-current choice. Git keeps the history.
+Decisions are one file per decision topic, named by the topic and rewritten in
+place when the choice changes, in mattpocock's short format with its
+three-part bar: hard to reverse, surprising, a real trade-off. Numbered
+records were rejected because a reader had to replay a chain of superseded
+files to learn the current choice. Git keeps the history.
 
 Roadmap entries are files named by slug, with the order only in the roadmap's
 README, so inserting an entry renumbers nothing. Nothing names an entry by
@@ -45,7 +45,8 @@ A document the owner keeps beyond these has a line in AGENTS.md's Documents
 list saying what it holds and never holds, which is its document scope. An
 owner override, a rule of the owner's that changes or removes a groundwork
 rule, has a line in AGENTS.md's Owner overrides section, and wins over
-groundwork's text and skills.
+groundwork's text and skills, though not over the checker, which reads no
+override.
 
 The checker enforces the parts a pattern can see: links, indexes, status
 lines, file names, the design's length, no code in the design or glossary, and

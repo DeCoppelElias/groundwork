@@ -1,9 +1,10 @@
 # Decisions
 
-One file per topic, named by the topic, such as `storage.md`. When a choice on
-a topic changes or grows, rewrite that topic's file so it states the current
-decision. Write a new file only for a new topic. Never number a file, whatever
-another skill's format says. Git keeps the history.
+One file per decision topic, named by the topic, such as `storage.md`. When a
+choice on a decision topic changes or grows, rewrite that topic's file so it
+states the current decision. Write a new file only for a new decision topic.
+Never number a file, whatever another skill's format says. Git keeps the
+history.
 
 A decision belongs here when it is hard to reverse, would surprise someone
 reading the code, and came from a real trade-off. Anything else lives in the
@@ -23,7 +24,7 @@ is the map: read it to find which decisions bear on a piece of work.
 
 ## Documents
 
-- [Documents](documents.md) the documents, their scopes, topic decisions and roadmap entries named by slug.
+- [Documents](documents.md) the documents, their scopes, decisions by decision topic and roadmap entries named by slug.
 
 ## Workflows
 

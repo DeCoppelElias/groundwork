@@ -8,4 +8,4 @@ file and one new line here, and nothing is ever renumbered.
 
 1. [Finishing skill](finishing-skill.md) done.
 2. [Document review](document-review.md) done.
-3. [Document alignment](document-alignment.md) not started.
+3. [Document alignment](document-alignment.md) done.

@@ -7,7 +7,7 @@ What it sets up:
 
 - `DESIGN.md` for the vision, goals and non-goals.
 - `CONTEXT.md` for the project's glossary.
-- `docs/adr/` for decisions, one file per topic, rewritten in place.
+- `docs/adr/` for decisions, one file per decision topic, rewritten in place.
 - `docs/ideas/` for what is wanted and not decided, bugs included.
 - `docs/roadmap/` for the committed build order.
 - `AGENTS.md` for how agents work in the project and when they ask, with

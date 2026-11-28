@@ -1,15 +1,14 @@
 # Document alignment
 
-Status: not started.
+Status: done.
 
-Builds the [Upgrading](../ideas/upgrading.md) and
-[Owner overrides](../ideas/owner-overrides.md) ideas: the setting-up skill
-brings a project's existing documents in line with the current groundwork,
-whatever they came from. It depends on [Document review](document-review.md),
-which it runs, and is bound by [Distribution](../adr/distribution.md),
+Builds the upgrading and owner overrides ideas: the setting-up skill brings a
+project's existing documents in line with the current groundwork, whatever
+they came from. It depends on [Document review](document-review.md), which it
+runs, and is bound by [Distribution](../adr/distribution.md),
 [Documents](../adr/documents.md), [Workflows](../adr/workflows.md) and
-[Evals](../adr/evals.md). The distribution decision gains how alignment
-works, and the documents and workflows decisions are rewritten in place.
+[Evals](../adr/evals.md). The distribution decision gains how alignment works,
+and the documents and workflows decisions are rewritten in place.
 
 ## When it runs
 

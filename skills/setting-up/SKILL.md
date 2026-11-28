@@ -12,9 +12,11 @@ project with them.
 ## Which path
 
 Look for `DESIGN.md`, `AGENTS.md`, `CONTEXT.md`, `docs/adr/`, `docs/ideas/`
-and `docs/roadmap/`. If none exists, set up a new project. If any exists,
-whatever wrote it, run document alignment. Never overwrite a file without the
-owner's go.
+and `docs/roadmap/`, and for any other document-like file as step 2 of
+document alignment lists them, such as a `TODO.md`, a `docs/decisions/` folder
+or a CLAUDE.md that holds instructions of its own. If none exists, set up a
+new project. If any exists, whatever wrote it, run document alignment. Never
+overwrite a file without the owner's go.
 
 ## Tokens
 
@@ -74,8 +76,8 @@ Do not commit. Show the list of files written and let the owner decide.
 5. Sort the other text, passage by passage:
    - groundwork covers it: move it into the document whose scope fits, such
      as a vision paragraph into DESIGN.md, a TODO item into an idea, or a
-     chain of numbered decisions into one topic file that states the current
-     choice.
+     chain of numbered decisions into one decision topic file that states
+     the current choice.
    - It describes the code: ask, recommending removal, since the code says
      it. A user-facing description in the README is judged by its own line.
    - Anything else: ask, recommending keeping it, in its own file or where it
@@ -89,13 +91,17 @@ Do not commit. Show the list of files written and let the owner decide.
    content moves, removals and questions, and the docs check's findings. The
    first group may take one go. Each removal and question takes its own.
    Wait.
-9. After the go, create the branch `align-documents` and apply the changes
-   there, without committing. Record the answers: a line in the Documents
-   list for each kept document, and a line in Owner overrides for each
-   override. Raise the CI pin to `{{GROUNDWORK_TAG}}`.
+9. After the go, apply the changes without committing. In a git repository,
+   first note the branch you are on, then create `align-documents`, or
+   `align-documents-2` and so on when that name is taken. Without git, apply
+   them in place. Record the answers: a line in the Documents list for each
+   kept document, and a line in Owner overrides for each override. Raise the
+   CI pin to `{{GROUNDWORK_TAG}}`.
 10. Run `groundwork-docs-check`, then `groundwork:reviewing-the-documents` on
     every type. Fix what they find in text this alignment wrote, and report
     the rest.
 11. Show the owner the changed files and what each step did. Once the owner
-    has seen the diff and confirms, commit, merge the branch into the main
-    branch, and push. Skip the push when there is no remote.
+    has seen the diff and confirms, commit on the alignment branch and merge
+    it into the branch you started from, or open a pull request where the
+    project works that way. Push when there is a remote. Without git, the
+    owner's confirmation ends it.
