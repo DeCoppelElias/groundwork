@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: align-foreign
+context:
+  scaffold_script: fixture.sh

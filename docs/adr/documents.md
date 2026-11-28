@@ -10,8 +10,8 @@ A document holds what its reader cannot get from the code. It repeats the
 code only for a reader who will not read it, such as a visitor to the
 README, and only what a user sees: what the project does and how to run it.
 How it is built stays in the code, because a repeat that no reader needs goes
-stale with nobody noticing. The glossary uses grill-with-docs' format, with
-its document scope at its top.
+stale with nobody noticing. The glossary uses grill-with-docs' format without
+its avoid lists, with its document scope at its top.
 
 Decisions are one file per topic, named by the topic and rewritten in place
 when the choice changes, in mattpocock's short format with its three-part bar:
@@ -35,7 +35,18 @@ roadmap entry's implementation plan lives in a gitignored `plans/` folder and
 is deleted when the entry merges, so it is working material and never a
 document that drifts.
 
+The glossary names each term specifically, with two words when the second says
+what kind of thing it is, and lists no words to avoid. Avoid lists were
+rejected because they grew into guesses at confusion and flagged words with
+other meanings in use, while a specific term cannot be confused in the first
+place.
+
+A document the owner keeps beyond these has a line in AGENTS.md's Documents
+list saying what it holds and never holds, which is its document scope. An
+owner override, a rule of the owner's that changes or removes a groundwork
+rule, has a line in AGENTS.md's Owner overrides section, and wins over
+groundwork's text and skills.
+
 The checker enforces the parts a pattern can see: links, indexes, status
-lines, file names, the design's length, no code in the design or glossary,
-and no word the glossary says to avoid. A glossary's avoid list holds only
-true synonyms, so the check can flag every use without exceptions.
+lines, file names, the design's length, no code in the design or glossary, and
+no avoid list in the glossary.

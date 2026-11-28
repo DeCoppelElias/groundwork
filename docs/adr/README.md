@@ -14,8 +14,8 @@ and why. It never tells how the project used to be or how the choice was
 reached, whatever another skill's format says. Add the rejected options only when the reason they lost is worth
 remembering, and the consequences only when they are not obvious.
 
-The list below groups the topics by area, one line each. It is the map: read
-it to find which decisions bear on a piece of work.
+The list below groups the decision topics by decision area, one line each. It
+is the map: read it to find which decisions bear on a piece of work.
 
 ## Distribution
 

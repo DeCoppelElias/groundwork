@@ -94,42 +94,20 @@ def check_design(root, findings):
             findings.append(f"DESIGN.md:{line_of(text, m.start())}: links a decision; DESIGN.md stays above them")
 
 
+AVOID_LINE = re.compile(r"^_Avoid_:", re.MULTILINE)
+
+
 def check_context(root, findings):
     path = root / "CONTEXT.md"
-    if path.exists():
-        check_no_code("CONTEXT.md", path.read_text(encoding="utf-8"), findings)
-
-
-TERM = re.compile(r"^\*\*(.+?)\*\*:\s*$")
-AVOID_LINE = re.compile(r"^_Avoid_:.*$", re.MULTILINE)
-
-
-def avoided_words(root):
-    """Each avoided word or phrase in the glossary, mapped to its term."""
-    path = root / "CONTEXT.md"
     if not path.exists():
-        return {}
-    words, term = {}, None
-    for line in path.read_text(encoding="utf-8").splitlines():
-        heading = TERM.match(line)
-        if heading:
-            term = heading.group(1)
-        elif line.startswith("_Avoid_:") and term:
-            for word in line[len("_Avoid_:"):].split(","):
-                word = word.strip().lower()
-                if word:
-                    words[word] = term
-    return words
-
-
-def check_avoided_words(root, path, text, words, findings):
-    prose = blank_out(AVOID_LINE, prose_of(text))
-    for word, term in words.items():
-        pattern = r"\b" + r"\s+".join(map(re.escape, word.split())) + r"\b"
-        for m in re.finditer(pattern, prose, re.IGNORECASE):
-            findings.append(
-                f"{rel_of(root, path)}:{line_of(text, m.start())}: says {word!r}; the glossary's word is {term}"
-            )
+        return
+    text = path.read_text(encoding="utf-8")
+    check_no_code("CONTEXT.md", text, findings)
+    for m in AVOID_LINE.finditer(prose_of(text)):
+        findings.append(
+            f"CONTEXT.md:{line_of(text, m.start())}: an avoid list; remove it, and name the term"
+            " more specifically if it is confused"
+        )
 
 
 SLUG_FILE = re.compile(r"^[a-z][a-z0-9-]*\.md$")
@@ -228,13 +206,11 @@ def check_tokens(root, path, text, findings):
 
 def check(root: Path):
     findings = []
-    words = avoided_words(root)
     for path in markdown_files(root):
         text = path.read_text(encoding="utf-8")
         check_links(root, path, text, findings)
         check_entry_numbers(root, path, text, findings)
         check_tokens(root, path, text, findings)
-        check_avoided_words(root, path, text, words, findings)
     check_design(root, findings)
     check_context(root, findings)
     check_adrs(root, findings)

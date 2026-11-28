@@ -32,5 +32,5 @@ build order lives, and asks the owner when something fits none of them.
 ## Non-goals
 
 - No tooling for one project or one stack, such as comment checks.
-- No writing rules. Those belong to the owner, not the kit.
+- No writing rules. Those belong to the owner, not to groundwork.
 - No grilling skill of its own. It uses the grills it builds on.

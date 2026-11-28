@@ -30,7 +30,6 @@ A small app.
 
 **Card**:
 One task on the board.
-_Avoid_: ticket
 """
 
 ADR = """# Storage
@@ -128,7 +127,7 @@ class DocsCheckTest(unittest.TestCase):
 
     def test_code_in_context_is_found(self):
         self.write("CONTEXT.md", CONTEXT + "\n```\nx = 1\n```\n")
-        self.assertFinding("CONTEXT.md:11: holds a code block")
+        self.assertFinding("CONTEXT.md:10: holds a code block")
 
     def test_a_missing_design_is_found(self):
         (self.root / "DESIGN.md").unlink()
@@ -209,25 +208,16 @@ class DocsCheckTest(unittest.TestCase):
         self.write("AGENTS.md", "# AGENTS.md\n\nThe skill fills `{{OWNER}}`.\n")
         self.assertEqual(self.findings(), [])
 
-    def test_an_avoided_word_is_found(self):
-        self.write("docs/adr/storage.md", ADR + "\nEach ticket is one line.\n")
-        self.assertFinding("docs/adr/storage.md:5: says 'ticket'; the glossary's word is Card")
+    def test_an_avoid_line_in_the_glossary_is_found(self):
+        self.write("CONTEXT.md", CONTEXT + "_Avoid_: ticket\n")
+        self.assertFinding("CONTEXT.md:9: an avoid list")
 
-    def test_an_avoided_word_is_found_whatever_its_case(self):
-        self.write("AGENTS.md", "# AGENTS.md\n\nTicket order is kept.\n")
-        self.assertFinding("AGENTS.md:3: says 'ticket'")
-
-    def test_an_avoided_phrase_is_found(self):
-        self.write("CONTEXT.md", CONTEXT.replace("_Avoid_: ticket", "_Avoid_: ticket, task card"))
-        self.write("README.md", "# Sample\n\nAdd a task card.\n")
-        self.assertFinding("README.md:3: says 'task card'")
-
-    def test_an_avoided_word_inside_code_is_ignored(self):
-        self.write("docs/adr/storage.md", ADR + "\nThe `ticket` field is legacy.\n")
+    def test_an_avoid_line_inside_code_is_ignored(self):
+        self.write("CONTEXT.md", CONTEXT + "\nThe format once had `_Avoid_: word` lines.\n")
         self.assertEqual(self.findings(), [])
 
-    def test_an_avoided_word_inside_a_longer_word_is_ignored(self):
-        self.write("docs/adr/storage.md", ADR + "\nTicketing is out of scope.\n")
+    def test_a_synonym_is_no_longer_a_finding(self):
+        self.write("docs/adr/storage.md", ADR + "\nEach ticket is one line.\n")
         self.assertEqual(self.findings(), [])
 
     def test_a_missing_root_is_reported_as_such(self):

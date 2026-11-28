@@ -37,8 +37,8 @@ A project with code and no documents stays
    meaning. A missing one is written from the template.
 3. Every document-like file, from a list the owner confirms: groundwork's
    paths and other markdown that holds a vision, decisions, ideas or plans.
-4. The result, through the docs check and the document review under the new
-   scopes.
+4. The result, through the docs check and, once the changes are applied, the
+   document review under the new scopes.
 
 ## Sorting
 
@@ -77,12 +77,14 @@ CONTEXT.md instead. Alignment proposes removing a project's avoid lines.
 
 The skill asks twice. First it shows the preferences and overrides and the
 file list. Then it sends every proposed change at once, grouped as
-groundwork's text, content moves, removals and questions, and the check and
-review findings. After the go it applies the changes on a branch,
-`align-documents`, without committing. Once the owner has seen the diff and
-confirms, it commits, merges and pushes, or skips the push when there is no
-remote. Tokens are read from the existing AGENTS.md, and only a missing one is
-asked. A setup with no documents is unchanged.
+groundwork's text, content moves, removals and questions, and the docs check's
+findings. After the go it applies the changes on a branch, `align-documents`,
+without committing, then runs the docs check and the document review on the
+result, since before that the review would judge against the old scopes. Once
+the owner has seen the diff and confirms, it commits, merges and pushes, or
+skips the push when there is no remote. Tokens are read from the existing
+AGENTS.md, and only a missing one is asked. A setup with no documents is
+unchanged.
 
 ## Eval
 

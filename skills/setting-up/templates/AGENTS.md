@@ -10,8 +10,8 @@ which have documents of their own.
 
 - `DESIGN.md` what {{PROJECT}} is for. Read it before proposing a feature.
 - `CONTEXT.md` the glossary. Use its words.
-- `docs/adr/` the decisions, one file per topic. Its README maps them by area.
-  Read the ones that bear on a change before making it.
+- `docs/adr/` the decisions, one file per decision topic. Its README maps them
+  by decision area. Read the ones that bear on a change before making it.
 - `docs/ideas/` what is wanted and not decided, and bugs found along the way.
   A new idea goes here without asking, in the format its README gives.
 - `docs/roadmap/` the committed build order, listed in its README.
@@ -23,6 +23,9 @@ Each document says at its top what it holds and never holds. When you are not
 sure where something belongs, ask {{OWNER}} rather than picking. Link a
 decision or a roadmap entry rather than restating it.
 
+A document {{OWNER}} keeps beyond these gets a line in the list above, saying
+what it holds and never holds, the way `README.md` has one.
+
 A document holds what its reader cannot get from the code. It repeats the
 code only for a reader who will not read it, and only at the level a user
 sees: what the project does and how to run it, never how it is built.
@@ -30,8 +33,12 @@ sees: what the project does and how to run it, never how it is built.
 `groundwork-docs-check` checks links, indexes and status lines. Run it after
 changing any document.
 
-To review the documents, or when {{OWNER}} asks to check them for drift, use
-`groundwork:reviewing-the-documents`.
+To review the documents, or when {{OWNER}} asks to check them for document
+drift, use `groundwork:reviewing-the-documents`.
+
+After the groundwork plugin updates, or when {{OWNER}} asks whether the
+documents still follow groundwork, bring them in line with
+`groundwork:setting-up`.
 
 ## Asking
 
@@ -59,6 +66,14 @@ and is never committed.
 When a roadmap entry's code is written, or {{OWNER}} asks to wrap it up,
 finish it with `groundwork:finishing-a-roadmap-entry` before any general
 finishing skill. Steps this project adds go after this line.
+
+## Owner overrides
+
+Rules of {{OWNER}}'s that change or remove a groundwork rule, one line each.
+They win over groundwork's text and skills, and document alignment and the
+document review read them first.
+
+None yet.
 
 ## Build and run
 

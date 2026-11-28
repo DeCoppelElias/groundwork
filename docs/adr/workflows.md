@@ -3,9 +3,10 @@
 A procedure, meaning steps an agent runs at a moment it can name, is a skill
 shipped in the plugin, and AGENTS.md names it in one line with that moment.
 A rule that holds on any turn, or overrides another skill, stays a line in
-AGENTS.md, and so does a procedure of a sentence or two. Setting up,
-finishing a roadmap entry and reviewing the documents are skills. Asking, the document scopes, the grill
-rule, the plan folder and where review findings go are rules.
+AGENTS.md, and so does a procedure of a sentence or two. Setting up, which
+also runs document alignment after a plugin update, finishing a roadmap entry
+and reviewing the documents are skills. Asking, the document scopes, the grill
+rule, the plan folder, owner overrides and where review findings go are rules.
 
 AGENTS.md is copied into a project once, at setup, so a procedure written there
 drifts in every project, while a skill updates with the plugin. A skill only
@@ -16,9 +17,9 @@ because a skill that has not loaded cannot win against one that has.
 
 A project adds steps to a procedure after its line in AGENTS.md. They add to
 the skill's steps, never remove one, and win where they conflict, since
-AGENTS.md is the owner's and the skill is the kit's. The finishing skill runs
-before any general finishing skill and ends at asking the owner, so another
-plugin's skill may do the merge after the go.
+AGENTS.md is the owner's and the skill is groundwork's. The finishing skill
+runs before any general finishing skill and ends at asking the owner, so
+another plugin's skill may do the merge after the go.
 
 The document review runs in the main agent, one document type at a time.
 A Haiku reviewer per type was rejected: in its eval the main agent alone

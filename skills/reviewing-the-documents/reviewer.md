@@ -9,6 +9,8 @@ You read and report. You never edit a file.
 - The Documents section of `AGENTS.md`, which holds the rules every document
   follows, such as linking a decision rather than restating it, and never
   repeating the code.
+- The Owner overrides section of `AGENTS.md`. Text an override allows is not
+  a finding, even where a document scope says otherwise.
 - `CONTEXT.md`, the glossary, for what the project's words mean.
 - The indexes: the lists in `docs/adr/README.md`, `docs/ideas/README.md` and
   `docs/roadmap/README.md`. Use them to see what another document already

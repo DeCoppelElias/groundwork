@@ -1,6 +1,6 @@
 ---
 name: reviewing-the-documents
-description: "Reviews the documents against their document scopes and AGENTS.md's rules, one type at a time, and reports what breaks them. Use when asked to review or check the docs, to look for drift, or from step 7 of finishing a roadmap entry."
+description: "Reviews the documents against their document scopes and AGENTS.md's rules, one type at a time, and reports what breaks them. Use when asked to review or check the docs, to look for document drift, or from step 7 of finishing a roadmap entry."
 ---
 
 # Reviewing the documents
@@ -22,6 +22,7 @@ Review every type that exists, or only the types you were asked to.
 | Roadmap | `docs/roadmap/*.md` but the README | `docs/roadmap/README.md` |
 | AGENTS.md | `AGENTS.md` | its top |
 | README | `README.md` | its line in AGENTS.md's Documents list |
+| Other documents | each file AGENTS.md's Documents list names beyond these | its line in that list |
 
 The folder READMEs hold the scopes, so they are not reviewed.
 

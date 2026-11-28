@@ -16,19 +16,20 @@ What it sets up:
   the project.
 - A GitHub Actions workflow that runs the checker, if the project is on GitHub.
 
-Setup refuses a project that already has `DESIGN.md`, `CONTEXT.md`,
-`AGENTS.md` or one of the `docs/` folders, since moving one onto groundwork is
-a migration rather than a setup. An existing
-`CLAUDE.md` or `.claude/settings.json` is merged into, never replaced.
+A project that already has documents, from an older groundwork or another
+system, is brought in line instead: Claude proposes where each piece of text
+goes, what to remove and what to keep, and changes nothing before you say go.
+Rules of your own that change groundwork's go in the Owner overrides section
+of `AGENTS.md`. An existing `CLAUDE.md` or `.claude/settings.json` is merged
+into, never replaced.
 
 It also ships `groundwork-docs-check`, which checks that the documents link up
 and stay within their rules. The rules live in `AGENTS.md`, and the
 procedures are skills: `setting-up` writes the documents, and
 `finishing-a-roadmap-entry` closes out a roadmap entry before it merges, and
 `reviewing-the-documents` checks the documents for what the docs check cannot
-see. To
-add steps of your own when a roadmap entry finishes, write them after the
-finishing line in `AGENTS.md`.
+see. To add steps of your own when a roadmap entry finishes, write them after
+the finishing line in `AGENTS.md`.
 
 It builds on [superpowers](https://github.com/obra/superpowers) and
 [mattpocock/skills](https://github.com/mattpocock/skills).
@@ -53,6 +54,7 @@ claude plugin marketplace add mattpocock/skills
 claude plugin install mattpocock-skills@mattpocock
 ```
 
-In a new project, ask Claude to set it up with groundwork.
+In a new project, ask Claude to set it up with groundwork. After updating the
+plugin, ask Claude to bring the project in line with groundwork.
 
 MIT licensed.
