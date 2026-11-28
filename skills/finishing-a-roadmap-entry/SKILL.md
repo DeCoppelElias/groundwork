@@ -8,7 +8,9 @@ description: "Finishes a roadmap entry once its code is written: tests, review, 
 Run these on the entry's branch, `entry-<slug>`, in order. Fix what a step
 turns up before moving on. AGENTS.md names the owner and the commands.
 
-1. The tests pass, using the commands in AGENTS.md's Build and run.
+1. The tests pass, using the commands in AGENTS.md's Build and run. When you
+   cannot run them, the owner's word that they pass settles it. Say in the
+   summary that you did not run them yourself.
 2. Review what the branch changed, with whatever reviewer the owner uses.
    Fix the findings the branch caused. A finding it did not cause goes into
    `docs/ideas/`.
