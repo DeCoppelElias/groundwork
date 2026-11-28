@@ -2,6 +2,10 @@
 
 A Claude Code plugin that gives a project a small set of documents and the workflows around them, so an AI agent can work in it in a structured way.
 
+This file holds how agents work in this project and when they ask. Past its
+first line, it never holds what the project is for or what it decided,
+which have documents of their own.
+
 ## Documents
 
 - `DESIGN.md` what groundwork is for. Read it before proposing a feature.
@@ -24,6 +28,9 @@ sees: what the project does and how to run it, never how it is built.
 
 `python scripts/docs_check.py .` checks links, indexes and status lines. Run it after
 changing any document.
+
+To review the documents, or when the owner asks to check them for drift, use
+`groundwork:reviewing-the-documents`.
 
 ## Asking
 

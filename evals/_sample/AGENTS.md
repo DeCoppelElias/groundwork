@@ -2,6 +2,10 @@
 
 A single-user task board in the browser.
 
+This file holds how agents work in this project and when they ask. Past its
+first line, it never holds what the project is for or what it decided,
+which have documents of their own.
+
 ## Documents
 
 - `DESIGN.md` what Taskboard is for. Read it before proposing a feature.
@@ -24,6 +28,9 @@ sees: what the project does and how to run it, never how it is built.
 
 `groundwork-docs-check` checks links, indexes and status lines. Run it after
 changing any document.
+
+To review the documents, or when the user asks to check them for drift, use
+`groundwork:reviewing-the-documents`.
 
 ## Asking
 

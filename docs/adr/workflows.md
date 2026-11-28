@@ -3,8 +3,8 @@
 A procedure, meaning steps an agent runs at a moment it can name, is a skill
 shipped in the plugin, and AGENTS.md names it in one line with that moment.
 A rule that holds on any turn, or overrides another skill, stays a line in
-AGENTS.md, and so does a procedure of a sentence or two. Setting up and
-finishing a roadmap entry are skills. Asking, the document scopes, the grill
+AGENTS.md, and so does a procedure of a sentence or two. Setting up,
+finishing a roadmap entry and reviewing the documents are skills. Asking, the document scopes, the grill
 rule, the plan folder and where review findings go are rules.
 
 AGENTS.md is copied into a project once, at setup, so a procedure written there

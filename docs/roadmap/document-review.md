@@ -1,6 +1,6 @@
 # Document review
 
-Status: not started.
+Status: in progress.
 
 Builds the [document review](../ideas/document-review.md) idea as the second
 procedure skill. It depends on [Finishing skill](finishing-skill.md), whose

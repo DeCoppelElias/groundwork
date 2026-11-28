@@ -52,6 +52,10 @@ entry, shipped as a skill.
 **Workflow**:
 The rules in AGENTS.md and the procedures together.
 
+**Document review**:
+A check of the documents against their document scopes, one reviewer per
+document type.
+
 **Grill**:
 A session of questions that settles a design before it is written down.
 _Avoid_: interview
