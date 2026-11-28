@@ -1,6 +1,6 @@
 # Skills for procedures
 
-Status: idea.
+Status: planned, built by [Finishing skill](../roadmap/finishing-skill.md).
 
 ## What it does
 
@@ -38,11 +38,4 @@ from its pointer line.
 
 ## Open questions
 
-- Which procedures move first: finishing an entry, the grill rules, the
-  document review?
-- Is the bar now "every procedure is a skill", or does a two-line
-  procedure stay in AGENTS.md?
-- Does a project's own AGENTS.md still hold project-specific steps, and
-  how does that sit beside the plugin's skills?
-- Does the pointer line alone reach the pass rate an inline procedure gets,
-  or does it need more, such as naming when to load the skill?
+Settled in a grill, and the answers are in its roadmap entry.

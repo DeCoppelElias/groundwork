@@ -1,6 +1,6 @@
 # Document review
 
-Status: idea.
+Status: planned, built by [Document review](../roadmap/document-review.md).
 
 ## What it does
 
@@ -29,10 +29,4 @@ baseline today.
 
 ## Open questions
 
-- Is it a skill, a command, or a step in finishing an entry?
-- Does it run in CI, which needs an API key, or only on demand?
-- One reviewer per type, or one per file for large folders?
-- Does each reviewer read only its lane, or also the rule in AGENTS.md and
-  the code a document could be repeating?
-- How does the report sort a clear break from a judgement call, so the owner
-  is not handed noise?
+Settled in a grill, and the answers are in its roadmap entry.
