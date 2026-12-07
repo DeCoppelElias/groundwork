@@ -23,7 +23,9 @@ groundwork rule, is an owner override in AGENTS.md's Owner overrides section,
 which every skill reads first. The checker reads no override, so an override
 cannot lift one of its checks. The finishing skill runs before any general
 finishing skill and ends at asking the owner, so another plugin's skill may do
-the merge after the go.
+the merge after the go. It checks that the tests pass but does not review the
+code, since review belongs to building the entry and to the owner's own coding
+workflow, which usually reviews as it goes.
 
 The document review runs in the main agent, one document type at a time.
 A Haiku reviewer per type was rejected: in its eval the main agent alone

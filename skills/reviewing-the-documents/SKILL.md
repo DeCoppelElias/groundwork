@@ -1,6 +1,6 @@
 ---
 name: reviewing-the-documents
-description: "Reviews the documents against their document scopes and AGENTS.md's rules, one type at a time, and reports what breaks them. Use when asked to review or check the docs, to look for document drift, or from step 7 of finishing a roadmap entry."
+description: "Reviews the documents against their document scopes and AGENTS.md's rules, one type at a time, and reports what breaks them. Use when asked to review or check the docs, to look for document drift, or from finishing a roadmap entry."
 ---
 
 # Reviewing the documents
